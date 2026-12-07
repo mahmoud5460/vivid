@@ -1,4 +1,6 @@
 @charset "UTF-8";
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display&display=swap');
+
 
 /* ============================================================
    vivid — warm, quiet lighting
@@ -128,7 +130,7 @@ html[dir="rtl"] .link:hover svg{transform:translateX(-3px)}
 .header-inner{display:flex;align-items:center;gap:clamp(14px,2.4vw,34px);min-height:72px}
 .brand{display:inline-flex;align-items:center;gap:9px;flex:0 0 auto}
 .brand-mark{width:26px;height:26px;color:var(--accent);flex:0 0 auto}
-.brand-word{font-family:"Instrument Serif",Georgia,serif;font-size:26px;line-height:1;letter-spacing:-.01em;padding-top:2px}
+.brand-word{font-family:"DM Serif Display",Georgia,serif;font-size:26px;line-height:1;letter-spacing:-.01em;padding-top:2px}
 .nav{display:none;align-items:center;gap:clamp(14px,1.9vw,26px);margin-inline-start:auto}
 .nav a{font-size:14.5px;color:var(--muted);padding:6px 0;position:relative;transition:color .3s var(--ease)}
 .nav a::after{content:"";position:absolute;inset-inline:0;bottom:0;height:1px;background:var(--accent);transform:scaleX(0);transform-origin:inline-start;transition:transform .4s var(--ease)}
