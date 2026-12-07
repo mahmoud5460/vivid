@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Add the full sitemap address here after the site is deployed, for example:
+# Sitemap: https://<username>.github.io/<repo>/sitemap.xml
